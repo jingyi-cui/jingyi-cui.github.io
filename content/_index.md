@@ -14,14 +14,16 @@ My name is pronounced jing-ee ts-way. Email: jingyi.cui@berkeley.edu.
 
 ### Working Papers
 
-* Bidding for Reputation (**Job Market Paper**) [[link]](/Cui_JMP.pdf) 
+* Bidding for Reputation [[link]](/Cui_JMP.pdf) 
 
 * Signaling in the Age of AI: Evidence from Cover Letters [[link]](/Signaling_AI_Cui_Dias_Ye.pdf) [[arxiv]](https://arxiv.org/abs/2509.25054)
 > Co-authors: [Gabriel Dias](https://economics.yale.edu/people/gabriel-dias-santamarina), [Justin Ye](https://economics.yale.edu/people/justin-ye)  
 > Revise and Resubmit: **Journal of Labor Economics**
 
-* The Global Market for White-Collar Jobs [[link]](/CuiSolomonWhiteCollarGlobalization.pdf) [[ssrn]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4942498)
+* Remote Multinationals: Wage Compression and Worker Sorting in Cross-Country Remote Work [[link]](/remote_multinationals.pdf) [[ssrn]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4942498)
 > Co-author: [Samuel Solomon](https://www.samuelmsolomon.com/)
+> previously circulated under "The Global Market for White-Collar Jobs"
+
 
 
 
