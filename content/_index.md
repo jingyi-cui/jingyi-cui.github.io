@@ -21,8 +21,7 @@ My name is pronounced jing-ee ts-way. Email: jingyi.cui@berkeley.edu.
 > Revise and Resubmit: **Journal of Labor Economics**
 
 * Remote Multinationals: Wage Compression and Worker Sorting in Cross-Country Remote Work [[link]](/remote_multinationals.pdf) [[ssrn]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4942498)
-> Co-author: [Samuel Solomon](https://www.samuelmsolomon.com/)
-> previously circulated under "The Global Market for White-Collar Jobs"
+> Co-author: [Samuel Solomon](https://www.samuelmsolomon.com/). Previously circulated under "The Global Market for White-Collar Jobs."
 
 
 
